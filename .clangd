@@ -1,2 +1,2 @@
 CompileFlags:
-  CompilationDatabase: build-release-size
+  CompilationDatabase: build-release-size-lto
